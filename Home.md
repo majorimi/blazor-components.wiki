@@ -23,6 +23,8 @@ UI Components:
 * [ ] CalendarControl: Renders a calendar control
 * [ ] MultiImageUploader: (might implemented by Blazor team)
 * [ ] Country Calling Code Picker with Flags: Phone number field with country codes and flags.
-* [ ] This site uses cookies: bottom banner with Accept/Reject and value should be stored in browser storage, also posted to server...
+* [ ] GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
 * [ ] Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 * [ ] Toggler button: Razor toggler fro bool value (circle, rounded, square) CSS background color and could be disabled.
+* [ ] Ad control: wrap advertisement scripts and HTML elements, etc
+* [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.

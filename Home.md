@@ -7,6 +7,7 @@ Extensions:
 * [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
 * [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
 * [ ] Drag&Drop:
+* [ ] CSS animation and transition events:
 * [ ] Animations and transitions:
 
 UI Components:

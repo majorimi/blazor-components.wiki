@@ -1,9 +1,13 @@
-Welcome to the blazor-components wiki!
+Welcome to the blazor-components wiki. Below you can read about Extension and component ideas.
+
+***
 
 Extensions:
-* [x] Blazor WebAssembly browser console log:
-* [ ] Server hosted Blazor browser console log:
+* [x] Blazor WebAssembly browser console log: logs to the Browser's Console window.
+* [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
 * [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
+* [ ] Drag&Drop:
+* [ ] Animations and transitions:
 
 UI Components:
 * [x] Debounce.Input: delaying onChanged event on HTML inputs:
@@ -18,7 +22,7 @@ UI Components:
 * [ ] Notifications: UI notification controls
    * Alert with title and content, close X button also configurable with TimerControl to auto close
    * Toast notification with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
-* [ ] ModalDialog: allows to create modals (popup) with title and context
+* [ ] ModalDialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
 * [ ] ReachTextEditor: Enables Markdown/Html enabled text editor
 * [ ] CalendarControl: Renders a calendar control
 * [ ] MultiImageUploader: (might implemented by Blazor team)
@@ -28,3 +32,11 @@ UI Components:
 * [ ] Toggler button: Razor toggler fro bool value (circle, rounded, square) CSS background color and could be disabled.
 * [ ] Ad control: wrap advertisement scripts and HTML elements, etc
 * [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
+
+***
+
+Issues and problems:
+- Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
+- ModalDialog: 
+  - Animate: has some problems it is CSS property and timer is not correct
+  - Focus: refocusing previous element only works with Id. see: https://github.com/dotnet/aspnetcore/issues/26496

@@ -2,13 +2,13 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 
 ***
 
-Extensions:
+## Extensions:
 * [x] Blazor WebAssembly browser console log: logs to the Browser's Console window.
 * [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
 * [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
 * [ ] Drag&Drop:
 
-UI Components:
+## UI Components:
 * [x] Debounce.Input: delaying onChanged event on HTML inputs:
    * DebounceInput
    * DebounceInputText
@@ -21,8 +21,8 @@ UI Components:
 * [ ] Notifications: UI notification controls
    * Alert with title and content, close X button also configurable with TimerControl to auto close
    * Toast notification with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
-* [ ] ModalDialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
-* [ ] CSS events: JS support for animation and transition events with injectable Services and Component wrapper
+* [ ] *ModalDialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
+* [ ] *CSS events: JS support for animation and transition events with injectable Services and Component wrapper
   * [ ] animation: supports 3 events add/remove
   * [ ] transition: CSS supports 1 event add/remove
 * [ ] ReachTextEditor: Enables Markdown/Html enabled text editor
@@ -30,16 +30,18 @@ UI Components:
 * [ ] MultiImageUploader: (might implemented by Blazor team)
 * [ ] Country Calling Code Picker with Flags: Phone number field with country codes and flags.
 * [ ] GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
-* [ ] Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
+* [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 * [ ] Toggler button: Razor toggler fro bool value (circle, rounded, square) CSS background color and could be disabled.
 * [ ] Ad control: wrap advertisement scripts and HTML elements, etc
 * [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
 
 ***
 
-Issues and problems:
+### Issues and problems:
 - [ ] Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
 - [ ] Debounce.Input: Timer code is written in 3 times since Component cannot inherit from 2 base classes. Potential idea to create 1 base component with RenderFrangement as input/inputText, etc.
 - [x] ModalDialog: 
   - [x] Animate: has some problems it is CSS property and timer is not correct
   - [x] Focus: refocusing previous element only works with Id. see: https://github.com/dotnet/aspnetcore/issues/26496
+
+**\* Currently in progress**

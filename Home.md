@@ -7,10 +7,6 @@ Extensions:
 * [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
 * [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
 * [ ] Drag&Drop:
-* [ ] CSS events: JS support for animation and transition events with Service Component? wrapper
-  * [ ] animation: 
-  * [ ] transition:
-* [ ] Animations and transitions:
 
 UI Components:
 * [x] Debounce.Input: delaying onChanged event on HTML inputs:
@@ -26,6 +22,9 @@ UI Components:
    * Alert with title and content, close X button also configurable with TimerControl to auto close
    * Toast notification with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
 * [ ] ModalDialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
+* [ ] CSS events: JS support for animation and transition events with injectable Services and Component wrapper
+  * [ ] animation: supports 3 events add/remove
+  * [ ] transition: CSS supports 1 event add/remove
 * [ ] ReachTextEditor: Enables Markdown/Html enabled text editor
 * [ ] CalendarControl: Renders a calendar control
 * [ ] MultiImageUploader: (might implemented by Blazor team)

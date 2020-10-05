@@ -7,7 +7,9 @@ Extensions:
 * [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
 * [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
 * [ ] Drag&Drop:
-* [ ] CSS animation and transition events:
+* [ ] CSS events: JS support for animation and transition events with Service Component? wrapper
+  * [ ] animation: 
+  * [ ] transition:
 * [ ] Animations and transitions:
 
 UI Components:
@@ -37,7 +39,8 @@ UI Components:
 ***
 
 Issues and problems:
-- Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
-- ModalDialog: 
-  - Animate: has some problems it is CSS property and timer is not correct
-  - Focus: refocusing previous element only works with Id. see: https://github.com/dotnet/aspnetcore/issues/26496
+- [ ] Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
+- [ ] Debounce.Input: Timer code is written in 3 times since Component cannot inherit from 2 base classes. Potential idea to create 1 base component with RenderFrangement as input/inputText, etc.
+- [x] ModalDialog: 
+  - [x] Animate: has some problems it is CSS property and timer is not correct
+  - [x] Focus: refocusing previous element only works with Id. see: https://github.com/dotnet/aspnetcore/issues/26496

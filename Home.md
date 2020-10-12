@@ -2,18 +2,19 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 
 ***
 
-## Extensions:
+## Planned Extensions:
 * [x] Blazor WebAssembly browser console log: logs to the Browser's Console window.
 * [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
 * [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
 * [ ] Drag&Drop:
 
-## UI Components:
+## Planned UI Components:
 * [x] Debounce.Input: delaying onChanged event on HTML inputs:
    * DebounceInput
    * DebounceInputText
    * DebounceTextArea
    * DebounceInputTextArea
+* [ ] Typeahead input: typeahead/autocomplete input with customizable templated dropdown.
 * [x] TimerControl: Wrapper around Timer with: delay, tick, reoccurre (exactNumber|Forewer), ElapsedEvent 
 * [x] Loading: 
    * Button: disabled button with customized animation and overlay until a specified Async operation finished.
@@ -21,10 +22,10 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 * [ ] Notifications: UI notification controls
    * Alert with title and content, close X button also configurable with TimerControl to auto close
    * Toast notification with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
-* [ ] *ModalDialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
-* [ ] *CSS events: JS support for animation and transition events with injectable Services and Component wrapper
-  * [ ] animation: supports 3 events add/remove
-  * [ ] transition: CSS supports 1 event add/remove
+* [x] *ModalDialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
+* [x] *CSS events: JS support for animation and transition events with injectable Services and Component wrapper
+  * [x] animation: supports 3 events add/remove
+  * [x] transition: CSS supports 1 event add/remove
 * [ ] ReachTextEditor: Enables Markdown/Html enabled text editor
 * [ ] CalendarControl: Renders a calendar control
 * [ ] MultiImageUploader: (might implemented by Blazor team)

@@ -15,6 +15,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    * [x] DebounceInputTextArea
 * [ ] *JS common components: 
    * [ ] OutsideClickHandler
+   * [ ] Element extensions
    * [ ] Scroll in list/text/etc.
    * [ ] Focus JS
 * [ ] *Typeahead input: typeahead/autocomplete input with customizable templated dropdown.

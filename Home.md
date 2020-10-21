@@ -13,7 +13,10 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    * [x] DebounceInputText
    * [x] DebounceTextArea
    * [x] DebounceInputTextArea
-* [ ] *JS common components: OutsideClickHandler, Scroll in list/text/etc. etc.
+* [ ] *JS common components: 
+   * [ ] OutsideClickHandler
+   * [ ] Scroll in list/text/etc.
+   * [ ] Focus JS
 * [ ] *Typeahead input: typeahead/autocomplete input with customizable templated dropdown.
 * [x] TimerControl: Wrapper around Timer with: delay, tick, reoccurre (exactNumber|Forewer), ElapsedEvent 
 * [x] Loading: 

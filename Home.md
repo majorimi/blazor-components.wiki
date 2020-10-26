@@ -14,23 +14,27 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    * [x] DebounceTextArea
    * [x] DebounceInputTextArea
 * [ ] *JS common components: 
-   * [ ] OutsideClickHandler
-   * [ ] Element extensions
+   * [x] OutsideClickHandler
+   * [x] Element extensions
    * [ ] Scroll in list/text/etc.
-   * [ ] Focus JS
-* [ ] *Typeahead input: typeahead/autocomplete input with customizable templated dropdown.
+   * [x] Focus JS
+* [ ] *Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
+   * [ ] TypeaheadInput
+   * [ ] TypeaheadInputText
+* [ ] Permalink control: wrapper to generate <a name=""></a> and scroll to element.
 * [x] TimerControl: Wrapper around Timer with: delay, tick, reoccurre (exactNumber|Forewer), ElapsedEvent 
 * [x] Loading: 
    * [x] Button: disabled button with customized animation and overlay until a specified Async operation finished.
    * [x] Layout: page overlay with loading content
 * [ ] Notifications: UI notification controls
-   * [x] Alert with title and content, close X button also configurable with TimerControl to auto close
-   * [x] Toast notification with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
+   * [ ] Alert: with title and content, close X button also configurable with TimerControl to auto close
+   * [ ] Tooltip: custom tooltip message on elements
+   * [ ] Toast notification: with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
 * [x] ModalDialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
 * [x] CSS events: JS support for animation and transition events with injectable Services and Component wrapper
   * [x] animation: supports 3 events add/remove
   * [x] transition: CSS supports 1 event add/remove
-* [ ] ReachTextEditor: Enables Markdown/Html enabled text editor
+* [ ] RichTextEditor: Enables Markdown/Html enabled text editor
 * [ ] CalendarControl: Renders a calendar control
 * [ ] MultiImageUploader: (might implemented by Blazor team)
 * [ ] Country Calling Code Picker with Flags: Phone number field with country codes and flags.

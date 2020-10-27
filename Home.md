@@ -8,25 +8,25 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 * [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
 
 ## Planned UI Components:
-* [x] Debounce.Input: delaying onChanged event on HTML inputs:
+* [x] Debounce: delaying onChanged event on HTML inputs:
    * [x] DebounceInput
    * [x] DebounceInputText
    * [x] DebounceTextArea
    * [x] DebounceInputTextArea
-* [ ] *JS common components: 
+* [x] JS common components: 
    * [x] OutsideClickHandler
    * [x] Element extensions
-   * [ ] Scroll in list/text/etc.
+   * [x] Scroll in list/text/etc.
    * [x] Focus JS
-* [ ] *Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
-   * [ ] TypeaheadInput
-   * [ ] TypeaheadInputText
-* [ ] Permalink control: wrapper to generate <a name=""></a> and scroll to element.
+* [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
+   * [x] TypeaheadInput
+   * [x] TypeaheadInputText
+* [ ] *Permalink control: wrapper to generate <a name=""></a> and scroll to element.
 * [x] TimerControl: Wrapper around Timer with: delay, tick, reoccurre (exactNumber|Forewer), ElapsedEvent 
 * [x] Loading: 
    * [x] Button: disabled button with customized animation and overlay until a specified Async operation finished.
    * [x] Layout: page overlay with loading content
-* [ ] Notifications: UI notification controls
+* [ ] *Notifications: UI notification controls
    * [ ] Alert: with title and content, close X button also configurable with TimerControl to auto close
    * [ ] Tooltip: custom tooltip message on elements
    * [ ] Toast notification: with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
@@ -41,17 +41,20 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 * [ ] GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
 * [ ] *Drag&Drop:
 * [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
-* [ ] Toggler button: Razor toggler fro bool value (circle, rounded, square) CSS background color and could be disabled.
-* [ ] Ad control: wrap advertisement scripts and HTML elements, etc
+* [ ] Toggler button: Razor toggler for bool value (circle, rounded, square) CSS background color and could be disabled.
+* [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
 * [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
 
 ***
 
 ### Issues and problems:
 - [ ] Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
-- [ ] Debounce.Input: Timer code is written in 3 times since Component cannot inherit from 2 base classes. Potential idea to create 1 base component with RenderFrangement as input/inputText, etc.
+- [ ] Debounce: Timer code is written in 3 times since Component cannot inherit from 2 base classes. Potential idea to create 1 base component with RenderFrangement as input/inputText, etc.
 - [x] ModalDialog: 
   - [x] Animate: has some problems it is CSS property and timer is not correct
   - [x] Focus: refocusing previous element only works with Id. see: https://github.com/dotnet/aspnetcore/issues/26496
+* [x] Typeahead:
+  - [ ] Should support Multiselect
+  - [ ] Code behind code is duplicated https://github.com/dotnet/aspnetcore/issues/27218
 
 **\* Currently in progress**

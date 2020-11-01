@@ -18,10 +18,11 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    * [x] Element extensions
    * [x] Scroll in list/text/etc.
    * [x] Focus JS
+   * [X] Clipboard JS
 * [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
    * [x] TypeaheadInput
    * [x] TypeaheadInputText
-* [ ] *Permalink control: wrapper to generate <a name=""></a> and scroll to element.
+* [x] Permalink control: navigation service and wrapper to generate <a name=""></a> and scroll to element.
 * [x] TimerControl: Wrapper around Timer with: delay, tick, reoccurre (exactNumber|Forewer), ElapsedEvent 
 * [x] Loading: 
    * [x] Button: disabled button with customized animation and overlay until a specified Async operation finished.
@@ -39,7 +40,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 * [ ] MultiImageUploader: (might implemented by Blazor team)
 * [ ] Country Calling Code Picker with Flags: Phone number field with country codes and flags.
 * [ ] GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
-* [ ] *Drag&Drop:
+* [ ] *Drag&Drop: support for drag and drop in Blazor.
 * [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 * [ ] Toggler button: Razor toggler for bool value (circle, rounded, square) CSS background color and could be disabled.
 * [ ] Ad control: wrap advertisement scripts and HTML elements, etc.

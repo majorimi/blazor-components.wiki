@@ -45,7 +45,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 * [ ] Toggler button: Razor toggler for bool value (circle, rounded, square) CSS background color and could be disabled.
 * [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
 * [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
-
+* [ ] Breadcrumb: breadcrumb navigation service and Link component.
 ***
 
 ### Issues and problems:

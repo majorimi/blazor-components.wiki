@@ -49,7 +49,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 ***
 
 ### Issues and problems:
-- [ ] Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
+- [x] Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
 - [ ] Debounce: Timer code is written in 3 times since Component cannot inherit from 2 base classes. Potential idea to create 1 base component with RenderFrangement as input/inputText, etc.
 - [x] ModalDialog: 
   - [x] Animate: has some problems it is CSS property and timer is not correct

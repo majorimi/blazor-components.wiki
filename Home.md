@@ -26,7 +26,8 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 * [x] TimerControl: Wrapper around Timer with: delay, tick, reoccurre (exactNumber|Forewer), ElapsedEvent 
 * [x] Loading: 
    * [x] Button: disabled button with customized animation and overlay until a specified Async operation finished.
-   * [x] Layout: page overlay with loading content
+   * [x] Page: page overlay with loading content
+   * [ ] Element: overlay wrapper with content and loading content
 * [ ] *Notifications: UI notification controls
    * [ ] Alert: with title and content, close X button also configurable with TimerControl to auto close
    * [ ] Tooltip: custom tooltip message on elements

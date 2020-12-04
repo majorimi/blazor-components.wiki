@@ -3,50 +3,52 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 ***
 
 ## Planned Extensions:
-* [x] Blazor WebAssembly browser console log: logs to the Browser's Console window.
-* [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
-* [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
+- [x] Blazor WebAssembly browser console log: logs to the Browser's Console window.
+- [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
+- [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
 
 ## Planned UI Components:
-* [x] Debounce: delaying onChanged event on HTML inputs:
-   * [x] DebounceInput
-   * [x] DebounceInputText
-   * [x] DebounceTextArea
-   * [x] DebounceInputTextArea
-* [x] JS common components: 
-   * [x] OutsideClickHandler
-   * [x] Element extensions
-   * [x] Scroll in list/text/etc.
-   * [x] Focus JS
-   * [X] Clipboard JS
-* [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
-   * [x] TypeaheadInput
-   * [x] TypeaheadInputText
-* [x] Permalink control: navigation service and wrapper to generate <a name=""></a> and scroll to element.
-* [x] TimerControl: Wrapper around Timer with: delay, tick, reoccurre (exactNumber|Forewer), ElapsedEvent 
-* [x] Loading: 
-   * [x] Button: disabled button with customized animation and overlay until a specified Async operation finished.
-   * [x] Page: page overlay with loading content
-   * [ ] Element: overlay wrapper with content and loading content
-* [ ] *Notifications: UI notification controls
-   * [ ] Alert: with title and content, close X button also configurable with TimerControl to auto close
-   * [ ] Tooltip: custom tooltip message on elements
-   * [ ] Toast notification: with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
-* [x] ModalDialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
-* [x] CSS events: JS support for animation and transition events with injectable Services and Component wrapper
-  * [x] animation: supports 3 events add/remove
-  * [x] transition: CSS supports 1 event add/remove
-* [ ] RichTextEditor: Enables Markdown/Html enabled text editor
-* [ ] CalendarControl: Renders a calendar control
-* [ ] MultiImageUploader: (might implemented by Blazor team)
-* [ ] Country Calling Code Picker with Flags: Phone number field with country codes and flags.
-* [ ] GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
-* [ ] *Drag&Drop: support for drag and drop in Blazor.
-* [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
-* [ ] Toggler button: Razor toggler for bool value (circle, rounded, square) CSS background color and could be disabled.
-* [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
-* [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
-* [ ] Breadcrumb: breadcrumb navigation service and Link component.
+- [x] Debounce: delaying onChanged event on HTML inputs:
+   - [x] DebounceInput
+   - [x] DebounceInputText
+   - [x] DebounceTextArea
+   - [x] DebounceInputTextArea
+- [x] JS common components: 
+   - [x] OutsideClickHandler
+   - [x] Element extensions
+   - [x] Scroll in list/text/etc.
+   - [x] Focus JS
+   - [X] Clipboard JS
+- [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
+   - [x] TypeaheadInput
+   - [x] TypeaheadInputText
+- [x] Permalink control: navigation service and wrapper to generate <a name=""></a> and scroll to element.
+- [x] TimerControl: Wrapper around Timer with: delay, tick, reoccurre (exactNumber|Forewer), ElapsedEvent 
+- [x] Loading: 
+   - [x] Button: disabled button with customized animation and overlay until a specified Async operation finished.
+   - [x] Page: page overlay with loading content
+   - [ ] Element: overlay wrapper with content and loading content
+- [ ] Notifications: UI notification controls
+   - [ ] Alert: with title and content, close X button also configurable with TimerControl to auto close
+   - [ ] Tooltip: custom tooltip message on elements
+   - [ ] Toast notification: with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
+- [x] ModalDialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
+- [x] CSS events: JS support for animation and transition events with injectable Services and Component wrapper
+  - [x] animation: supports 3 events add/remove
+  - [x] transition: CSS supports 1 event add/remove
+- [ ] RichTextEditor: Enables Markdown/Html enabled text editor
+- [ ] CalendarControl: Renders a calendar control
+- [ ] MultiImageUploader: (might implemented by Blazor team)
+- [ ] Country Calling Code Picker with Flags: Phone number field with country codes and flags.
+- [ ] GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
+- [ ] *Drag&Drop: support for drag and drop in Blazor.
+- [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
+- [ ] *Toggle:
+  - [ ] Switch: Razor toggle switch for bool value (circle, rounded, square) CSS background color and could be disabled.
+  - [ ] Button: Razor toggle button for bool value (circle, rounded, square) CSS background color and could be disabled. (also should be group button)
+- [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
+- [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
+- [ ] Breadcrumb: breadcrumb navigation service and Link component.
 ***
 
 ### Issues and problems:

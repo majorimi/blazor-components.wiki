@@ -39,13 +39,17 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] RichTextEditor: Enables Markdown/Html enabled text editor
 - [ ] CalendarControl: Renders a calendar control
 - [ ] MultiImageUploader: (might implemented by Blazor team)
-- [ ] Country Calling Code Picker with Flags: Phone number field with country codes and flags.
+- [ ] CountryInputs:
+   - [ ] Calling Code Picker with Flags: Phone number field with country codes and flags.
+   - [ ] Country selector with flags.
+   - [ ] US States selector with flags.
 - [ ] GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
 - [ ] *Drag&Drop: support for drag and drop in Blazor.
 - [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 - [ ] *Toggle:
-  - [ ] Switch: Razor toggle switch for bool value (circle, rounded, square) CSS background color and could be disabled.
-  - [ ] Button: Razor toggle button for bool value (circle, rounded, square) CSS background color and could be disabled. (also should be group button)
+  - [x] Switch: Razor toggle switch for bool value (circle, rounded, square) CSS background color and could be disabled.
+  - [ ] Button: Razor toggle button for bool value with customizable Content, CSS background color and could be disabled. 
+  - [ ] Button Group: Razor container for Toggle Buttons. It allows only 1 Checked button.
 - [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
 - [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
@@ -57,8 +61,10 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [x] ModalDialog: 
   - [x] Animate: has some problems it is CSS property and timer is not correct
   - [x] Focus: refocusing previous element only works with Id. see: https://github.com/dotnet/aspnetcore/issues/26496
-* [x] Typeahead:
+- [x] Typeahead:
   - [ ] Should support Multiselect
   - [ ] Code behind code is duplicated https://github.com/dotnet/aspnetcore/issues/27218
+- [x] Permalink control:
+  - [ ] Link icon should have Tooltip to show "Copy link"
 
 **\* Currently in progress**

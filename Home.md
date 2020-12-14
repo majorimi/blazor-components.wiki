@@ -48,8 +48,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 - [ ] *Toggle:
   - [x] Switch: Razor toggle switch for bool value (circle, rounded, square) CSS background color and could be disabled.
-  - [ ] Button: Razor toggle button for bool value with customizable Content, CSS background color and could be disabled. 
+  - [X] Button: Razor toggle button for bool value with customizable Content, CSS background color and could be disabled. 
   - [ ] Button Group: Razor container for Toggle Buttons. It allows only 1 Checked button.
+- [ ] *Tab: customizable tab control with multiple tabs and custom content.
 - [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
 - [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.

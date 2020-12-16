@@ -46,11 +46,12 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
 - [ ] *Drag&Drop: support for drag and drop in Blazor.
 - [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
-- [ ] *Toggle:
+- [X] Toggle:
   - [x] Switch: Razor toggle switch for bool value (circle, rounded, square) CSS background color and could be disabled.
   - [X] Button: Razor toggle button for bool value with customizable Content, CSS background color and could be disabled. 
-  - [ ] Button Group: Razor container for Toggle Buttons. It allows only 1 Checked button.
+  - [X] Button Group: Razor container for Toggle Buttons. It allows only 1 Checked button.
 - [ ] *Tab: customizable tab control with multiple tabs and custom content.
+- [ ] Image carousel: component to show images automatically sliding or edge clicked.
 - [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
 - [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
@@ -67,5 +68,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
   - [ ] Code behind code is duplicated https://github.com/dotnet/aspnetcore/issues/27218
 - [x] Permalink control:
   - [ ] Link icon should have Tooltip to show "Copy link"
+- [X] Toggle:
+  - [ ] Swithc and Button should have Tooltip support.
 
 **\* Currently in progress**

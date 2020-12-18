@@ -61,7 +61,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
 ***
 
-### Issues and problems:
+### Known problems and potential improvemetns:
 - [x] Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
 - [ ] Debounce: Timer code is written in 3 times since Component cannot inherit from 2 base classes. Potential idea to create 1 base component with RenderFrangement as input/inputText, etc.
 - [ ] Loading:

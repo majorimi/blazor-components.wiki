@@ -18,6 +18,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Element extensions
    - [x] Scroll in list/text/etc.
    - [x] Focus JS
+   - [x] Resize JS
    - [X] Clipboard JS
 - [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
    - [x] TypeaheadInput
@@ -50,7 +51,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
   - [x] Switch: Razor toggle switch for bool value (circle, rounded, square) CSS background color and could be disabled.
   - [X] Button: Razor toggle button for bool value with customizable Content, CSS background color and could be disabled. 
   - [X] Button Group: Razor container for Toggle Buttons. It allows only 1 Checked button.
-- [ ] *Tab: customizable tab control with multiple tabs and custom content.
+- [X] Tab: customizable tab control with multiple tabs and custom content.
 - [ ] Collapse: 
    - [ ] Collapse customizable control with custom content and configurable animation.
    - [ ] Collapse Group container for Collapse control to allow only 1 element to collapsed at once.
@@ -75,6 +76,8 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [x] Permalink control:
   - [ ] Link icon should have Tooltip to show "Copy link"
 - [X] Toggle:
-  - [ ] Swithc and Button should have Tooltip support.
+  - [ ] Switch and Button should have Tooltip support.
+- [X] Toggle:
+  - [ ] Tabs should have Tooltip support.
 
 **\* Currently in progress**

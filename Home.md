@@ -5,7 +5,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 ## Planned Extensions:
 - [x] Blazor WebAssembly browser console log: logs to the Browser's Console window.
 - [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
-- [ ] Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
+- [ ] *Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
 
 ## Planned UI Components:
 - [x] Debounce: delaying onChanged event on HTML inputs:
@@ -28,7 +28,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [x] Loading: 
    - [x] Button: disabled button with customized animation and overlay until a specified Async operation finished.
    - [x] Page: page overlay with loading content
-   - [ ] Element: overlay wrapper with content and loading content
+   - [ ] *Element: overlay wrapper with content and loading content
 - [ ] Notifications: UI notification controls
    - [ ] Alert: with title and content, close X button also configurable with TimerControl to auto close
    - [ ] Tooltip: custom tooltip message on elements
@@ -52,7 +52,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
   - [X] Button: Razor toggle button for bool value with customizable Content, CSS background color and could be disabled. 
   - [X] Button Group: Razor container for Toggle Buttons. It allows only 1 Checked button.
 - [X] Tab: customizable tab control with multiple tabs and custom content.
-- [ ] Collapse: 
+- [ ] *Collapse: 
    - [ ] Collapse customizable control with custom content and configurable animation.
    - [ ] Collapse Group container for Collapse control to allow only 1 element to collapsed at once.
 - [ ] Image carousel: component to show images automatically sliding or edge clicked.

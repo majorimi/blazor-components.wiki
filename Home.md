@@ -28,7 +28,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [x] Loading: 
    - [x] Button: disabled button with customized animation and overlay until a specified Async operation finished.
    - [x] Page: page overlay with loading content
-   - [ ] *Element: overlay wrapper with content and loading content
+   - [x] Element: overlay wrapper with content and loading content
 - [ ] Notifications: UI notification controls
    - [ ] Alert: with title and content, close X button also configurable with TimerControl to auto close
    - [ ] Tooltip: custom tooltip message on elements
@@ -39,7 +39,6 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
   - [x] transition: CSS supports 1 event add/remove
 - [ ] RichTextEditor: Enables Markdown/Html enabled text editor
 - [ ] CalendarControl: Renders a calendar control
-- [ ] MultiImageUploader: (might implemented by Blazor team)
 - [ ] CountryInputs:
    - [ ] Calling Code Picker with Flags: Phone number field with country codes and flags.
    - [ ] Country selector with flags.
@@ -55,7 +54,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] *Collapse: 
    - [ ] Collapse customizable control with custom content and configurable animation.
    - [ ] Collapse Group container for Collapse control to allow only 1 element to collapsed at once.
-- [ ] Image carousel: component to show images automatically sliding or edge clicked.
+- [ ] Image carousel: component to show images automatically (or manual), edge clicked or count icon click sliding. Support navigation if provided.
+- [ ] MultiImage Uploader: multi select with preview, reordering, edit, delete... Size limit support with image processing (resize, reduce if it is possible)...
+- [ ] Image view: single or multi image viewer/slider. When clicked image should be magnified...
 - [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
 - [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
@@ -64,12 +65,12 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 ### Known problems and potential improvemetns:
 - [x] Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
 - [ ] Debounce: Timer code is written in 3 times since Component cannot inherit from 2 base classes. Potential idea to create 1 base component with RenderFrangement as input/inputText, etc.
-- [ ] Loading:
-  - [ ] Set/Reset might be better to set with public property as a Parameter. Deprecate public methods to avoid using of @ref=""
+- [x] Loading:
+  - [x] Set/Reset might be better to set with public property as a Parameter. Deprecate public methods to avoid using of @ref=""
 - [x] ModalDialog: 
   - [x] Animate: has some problems it is CSS property and timer is not correct
   - [x] Focus: refocusing previous element only works with Id. see: https://github.com/dotnet/aspnetcore/issues/26496
-  - [ ] Open/Close might be better to set with public property as a Parameter. Deprecate public methods to avoid using of @ref=""
+  - [ ] ~~Open/Close might be better to set with public property as a Parameter. Deprecate public methods to avoid using of @ref=""~~
 - [x] Typeahead:
   - [ ] Should support Multiselect
   - [ ] Code behind code is duplicated https://github.com/dotnet/aspnetcore/issues/27218

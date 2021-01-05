@@ -51,9 +51,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
   - [X] Button: Razor toggle button for bool value with customizable Content, CSS background color and could be disabled. 
   - [X] Button Group: Razor container for Toggle Buttons. It allows only 1 Checked button.
 - [X] Tab: customizable tab control with multiple tabs and custom content.
-- [ ] *Collapse: 
-   - [ ] Collapse customizable control with custom content and configurable animation.
-   - [ ] Collapse Group container for Collapse control to allow only 1 element to collapsed at once.
+- [x] Collapse: 
+   - [x] Collapse customizable control with custom content and configurable animation.
+   - [x] Collapse Group container for Collapse control to allow only 1 element to collapsed at once.
 - [ ] Image carousel: component to show images automatically (or manual), edge clicked or count icon click sliding. Support navigation if provided.
 - [ ] MultiImage Uploader: multi select with preview, reordering, edit, delete... Size limit support with image processing (resize, reduce if it is possible)...
 - [ ] Image view: single or multi image viewer/slider. When clicked image should be magnified...

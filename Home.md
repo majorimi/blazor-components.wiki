@@ -20,6 +20,8 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Focus JS
    - [x] Resize JS
    - [X] Clipboard JS
+   - [] Browser Lang JS
+   - [] GEO JS
 - [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
    - [x] TypeaheadInput
    - [x] TypeaheadInputText

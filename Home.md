@@ -16,11 +16,12 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [x] JS common components: 
    - [x] OutsideClickHandler
    - [x] Element extensions
-   - [x] Scroll in list/text/etc.
+   - [x] Scroll page in list/text/etc.
+     - [ ] Sticky scroll to page top/end components
    - [x] Focus JS
    - [x] Resize JS
    - [X] Clipboard JS
-   - [ ] Browser Lang JS
+   - [x] Browser Lang JS
    - [ ] GEO JS
 - [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
    - [x] TypeaheadInput

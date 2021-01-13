@@ -22,7 +22,8 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Resize JS
    - [X] Clipboard JS
    - [x] Browser Lang JS
-   - [ ] GEO JS
+   - [ ] GEO JS (Geolocation features, GPS access)
+   - [ ] Media JS (Microphone, camera access)
 - [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
    - [x] TypeaheadInput
    - [x] TypeaheadInputText

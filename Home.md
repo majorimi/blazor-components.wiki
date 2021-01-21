@@ -22,7 +22,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Resize JS
    - [X] Clipboard JS
    - [x] Browser Lang JS
-   - [ ] GEO JS (Geolocation features, GPS access)
+   - [x] GEO JS (Geolocation features, GPS access)
    - [ ] Media JS (Microphone, camera access)
 - [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
    - [x] TypeaheadInput
@@ -62,7 +62,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] MultiImage Uploader: multi select with preview, reordering, edit, delete... Size limit support with image processing (resize, reduce if it is possible)...
 - [ ] Image view: single or multi image viewer/slider. When clicked image should be magnified...
 - [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
-- [ ] Map: wrap Gmap and Bing into Blazor with pins, clusters, etc.
+- [ ] *Maps components: wrapping features to .Net Blazor components which supports: paths, pins, clusters, events, etc.
+   - [ ] Gmap and Static and JavaScript API maps.
+   - [ ] Bing maps
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
 ***
 

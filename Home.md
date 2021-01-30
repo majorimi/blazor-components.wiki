@@ -42,7 +42,10 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
   - [x] animation: supports 3 events add/remove
   - [x] transition: CSS supports 1 event add/remove
 - [ ] RichTextEditor: Enables Markdown/Html enabled text editor
-- [ ] CalendarControl: Renders a calendar control
+- [ ] DateTime inputs:
+   - [ ] DateTime picker: input field which renders a customizable calendar control
+   - [ ] Time picker: input field with time selector available
+- [ ] Dropdown with checkbox list and multiple select.
 - [ ] CountryInputs:
    - [ ] Calling Code Picker with Flags: Phone number field with country codes and flags.
    - [ ] Country selector with flags.
@@ -58,9 +61,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [x] Collapse: 
    - [x] Collapse customizable control with custom content and configurable animation.
    - [x] Collapse Group container for Collapse control to allow only 1 element to collapsed at once.
-- [ ] Image carousel: component to show images automatically (or manual), edge clicked or count icon click sliding. Support navigation if provided.
+- [ ] Carousel: component to show images automatically (or manual) sliding, edge or count icon clickable. Support navigation if URLs provided.
+- [ ] Image view: single or multi image viewer/(auto)slider. When clicked image should be magnified...
 - [ ] MultiImage Uploader: multi select with preview, reordering, edit, delete... Size limit support with image processing (resize, reduce if it is possible)...
-- [ ] Image view: single or multi image viewer/slider. When clicked image should be magnified...
 - [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
 - [ ] *Maps components: wrapping features to .Net Blazor components which supports: paths, pins, clusters, events, etc.
    - [ ] Gmap and Static and JavaScript API maps.

@@ -6,6 +6,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [x] Blazor WebAssembly browser console log: logs to the Browser's Console window.
 - [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
 - [ ] *Browser store: reads writes JSON serialized data to browser store, with date and optional expiry.
+- [ ] SEO (Search Engine Optimization) package to simplify HTML Head upadates.
 
 ## Planned UI Components:
 - [x] Debounce: delaying onChanged event on HTML inputs:

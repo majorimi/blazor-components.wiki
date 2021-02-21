@@ -4,6 +4,7 @@
   - Internal changes and fixes JS dispose, etc.
   - Browser Language JS
   - Geo JS
+  - Head JS
 - Demo app redesign
 
 - Maps

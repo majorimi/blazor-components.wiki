@@ -25,6 +25,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Browser Lang JS
    - [x] GEO JS (Geolocation features, GPS access)
    - [ ] Media JS (Microphone, camera access)
+   - [ ] Notification JS (browser supported Notifications API)
    - [x] Head JS
 - [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
    - [x] TypeaheadInput
@@ -52,7 +53,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [ ] Calling Code Picker with Flags: Phone number field with country codes and flags.
    - [ ] Country selector with flags.
    - [ ] US States selector with flags.
-- [ ] GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
+- [ ] *GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
 - [ ] *Drag&Drop: support for drag and drop in Blazor.
 - [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 - [X] Toggle:
@@ -67,8 +68,8 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] Image view: single or multi image viewer/(auto)slider. When clicked image should be magnified...
 - [ ] MultiImage Uploader: multi select with preview, reordering, edit, delete... Size limit support with image processing (resize, reduce if it is possible)...
 - [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
-- [ ] *Maps components: wrapping features to .Net Blazor components which supports: paths, pins, clusters, events, etc.
-   - [ ] Gmap and Static and JavaScript API maps.
+- [x] *Maps components: wrapping features to .Net Blazor components which supports: paths, pins, clusters, events, etc.
+   - [x] Gmap and Static and JavaScript API maps.
    - [ ] Bing maps
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
 ***

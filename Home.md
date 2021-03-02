@@ -8,7 +8,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [X] Browser storages: reads/writes JSON serialized data to browser storages, with date and optional expiry.
    - [x] Local Storage
    - [x] Session Storage
-   - [] Cookies
+   - [ ] Cookies
 - [ ] SEO (Search Engine Optimization) package to simplify HTML Head upadates.
 
 ## Planned UI Components:

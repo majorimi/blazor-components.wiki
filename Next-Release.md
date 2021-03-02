@@ -6,7 +6,10 @@
   - Geo JS
   - Head JS
 - Demo app redesign
-
 - Maps
-- Drag and Drop
 - BrowserStrorage
+
+
+***
+
+- Drag and Drop

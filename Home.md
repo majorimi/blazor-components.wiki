@@ -8,8 +8,8 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [X] Browser storages: reads/writes JSON serialized data to browser storages, with date and optional expiry.
    - [x] Local Storage
    - [x] Session Storage
-   - [ ] Cookies
-- [ ] SEO (Search Engine Optimization) package to simplify HTML Head upadates.
+   - [X] Cookies
+- [ ] SEO (Search Engine Optimization) package to simplify HTML Head updates.
 
 ## Planned UI Components:
 - [x] Debounce: delaying onChanged event on HTML inputs:
@@ -30,7 +30,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [ ] Media JS (Microphone, camera access)
    - [ ] Notification JS (browser supported Notifications API)
    - [x] Head JS
-- [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc
+- [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc.
    - [x] TypeaheadInput
    - [x] TypeaheadInputText
 - [x] Permalink control: navigation service and wrapper to generate <a name=""></a> and scroll to element.

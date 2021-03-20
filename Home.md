@@ -9,7 +9,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Local Storage
    - [x] Session Storage
    - [X] Cookies
-- [ ] SEO (Search Engine Optimization) package to simplify HTML Head updates.
+- [ ] *SEO (Search Engine Optimization) package to simplify HTML Head updates.
 
 ## Planned UI Components:
 - [x] Debounce: delaying onChanged event on HTML inputs:
@@ -21,7 +21,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] OutsideClickHandler
    - [x] Element extensions
    - [x] Scroll page in list/text/etc.
-     - [ ] Sticky scroll to page top/end components
+     - [ ] *Sticky scroll to page top/end components
    - [x] Focus JS
    - [x] Resize JS
    - [X] Clipboard JS
@@ -73,11 +73,11 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
 - [x] *Maps components: wrapping features to .Net Blazor components which supports: paths, pins, clusters, events, etc.
    - [x] Gmap and Static and JavaScript API maps.
-   - [ ] Bing maps
+   - [ ] *Bing maps
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
 ***
 
-### Known problems and potential improvemetns:
+### Known problems and potential improvements:
 - [x] Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
 - [ ] Debounce: Timer code is written in 3 times since Component cannot inherit from 2 base classes. Potential idea to create 1 base component with RenderFrangement as input/inputText, etc.
 - [x] Loading:

@@ -1,1 +1,3 @@
+- Scroll Js fixes
+- Sticky scroll to page bottom/top components
 - Drag and Drop

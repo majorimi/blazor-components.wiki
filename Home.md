@@ -21,7 +21,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] OutsideClickHandler
    - [x] Element extensions
    - [x] Scroll page in list/text/etc.
-     - [ ] *Sticky scroll to page top/end components
+     - [x] Sticky scroll to page top/end components
    - [x] Focus JS
    - [x] Resize JS
    - [X] Clipboard JS

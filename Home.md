@@ -10,6 +10,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Session Storage
    - [X] Cookies
 - [ ] *SEO (Search Engine Optimization) package to simplify HTML Head updates.
+- [ ] *Analytics for tracking Blazor app usage (Google)
 
 ## Planned UI Components:
 - [x] Debounce: delaying onChanged event on HTML inputs:

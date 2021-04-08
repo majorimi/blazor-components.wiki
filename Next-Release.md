@@ -1,3 +1,4 @@
 - Scroll Js fixes, added "smooth" scroll
 - Sticky scroll to page bottom/top components
 - Drag and Drop
+- Analytics

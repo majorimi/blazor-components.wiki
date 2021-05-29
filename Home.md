@@ -5,10 +5,12 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 ## Planned Extensions:
 - [x] Blazor WebAssembly browser console log: logs to the Browser's Console window.
 - [x] Server hosted Blazor browser console log: logs to the Browser's Console window.
-- [X] Browser storages: reads/writes JSON serialized data to browser storages, with date and optional expiry.
+- [X] Browser Storages: reads/writes JSON serialized data to browser storages, with date and optional expiry.
    - [x] Local Storage
    - [x] Session Storage
    - [X] Cookies
+- [ ] Browser Cache: reads/writes JSON serialized data to browser cache.
+   - [ ] Cache Storage
 - [ ] *SEO (Search Engine Optimization) package to simplify HTML Head updates.
 - [ ] *Analytics for tracking Blazor app usage (Google)
 

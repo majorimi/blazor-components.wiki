@@ -51,9 +51,11 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
   - [x] animation: supports 3 events add/remove
   - [x] transition: CSS supports 1 event add/remove
 - [ ] RichTextEditor: Enables Markdown/Html enabled text editor
-- [ ] *Inputs with max length counter: limiting maximum chars for inputs
-   - [ ] *Input field with maxlength and a counter of remaining chars
-   - [ ] *Textarea with maxlength and a counter of remaining chars
+- [x] Inputs with max length counter: limiting maximum chars for inputs and showing remaining countdown:
+   - [x] MaxLengthInput
+   - [x] DebounceInputText
+   - [x] MaxLengthTextarea
+   - [x] DebounceInputTextArea
 - [ ] DateTime inputs:
    - [ ] DateTime picker: input field which renders a customizable calendar control
    - [ ] Time picker: input field with time selector available

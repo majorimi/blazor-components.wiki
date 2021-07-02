@@ -33,8 +33,8 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [ ] Media JS (Microphone, camera access)
    - [ ] Notification JS (browser supported Notifications API)
    - [x] Head JS
-   - [ ] Browser time simple: `new Date();`
-   - [ ] Browser color theme dark/light mode, etc.
+   - [x] Browser time simple: `new Date();`
+   - [x] Browser color theme dark/light mode, etc.
 - [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc.
    - [x] TypeaheadInput
    - [x] TypeaheadInputText

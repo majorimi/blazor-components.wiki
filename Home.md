@@ -64,7 +64,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [ ] Calling Code Picker with Flags: Phone number field with country codes and flags.
    - [ ] Country selector with flags.
    - [ ] US States selector with flags.
-- [ ] *GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
+- [x] *GDPR: "This site uses cookies" banner at page bottom with Accept/Reject and value should be stored in browser storage, also posted to server...
+   - [ ] Simple banner at page bottom/top with Accept/Reject
+   - [ ] Overlay with poup with toggles and detailed cookies info
 - [ ] *Drag&Drop: support for drag and drop in Blazor.
 - [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 - [X] Toggle:

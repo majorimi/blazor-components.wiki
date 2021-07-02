@@ -3,6 +3,7 @@
 - Google maps bugfix
 - Analytics
 - Permalink simplify initialization
+- Inputs with max length counter
 
 TODO:
 - Drag and Drop

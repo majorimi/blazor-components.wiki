@@ -1,5 +1,8 @@
-- Scroll Js fixes, added "smooth" scroll
-- Sticky scroll to page bottom/top components
+- JS interops:
+  - Scroll Js fixes, added "smooth" scroll
+  - Sticky scroll to page bottom/top components
+  - Browser time simple: new Date();
+  - Browser color theme dark/light mode, etc.
 - Google maps bugfix
 - Analytics
 - Permalink simplify initialization

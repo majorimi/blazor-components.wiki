@@ -87,11 +87,13 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Gmap and Static and JavaScript API maps.
    - [ ] *Bing maps
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
+- [ ] Star rating: 5 stars image with click rating, supports half star, etc.
 ***
 
 ### Known problems and potential improvements:
 - [x] Server hosted Blazor browser console log: it does not work with JS, should be open a SignalR channel and receive all logs from server.
 - [ ] Debounce: Timer code is written in 3 times since Component cannot inherit from 2 base classes. Potential idea to create 1 base component with RenderFrangement as input/inputText, etc.
+- [ ] MaxLenght: Logic is written in 3 times since Component cannot inherit from 2 base classes.
 - [x] Loading:
   - [x] Set/Reset might be better to set with public property as a Parameter. Deprecate public methods to avoid using of @ref=""
 - [x] ModalDialog: 

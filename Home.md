@@ -87,7 +87,8 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Gmap and Static and JavaScript API maps.
    - [ ] *Bing maps
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
-- [ ] Star rating: 5 stars image with click rating, supports half star, etc.
+- [ ] Star rating: with 5 stars scalable image with click rating, supports half star, etc.
+- [ ] Search textbox: with "magnifier" icon and "x" to clear text, "collapse" on hover etc. (Potentially can be generic input with icon, etc. and themeable as Search)
 ***
 
 ### Known problems and potential improvements:

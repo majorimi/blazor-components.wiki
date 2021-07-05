@@ -1,5 +1,5 @@
 - JS interops:
-  - Scroll Js fixes, added "smooth" scroll
+  - Scroll JS fixes, added "smooth" scroll
   - Sticky scroll to page bottom/top components
   - Browser time simple: new Date();
   - Browser color theme dark/light mode, etc.
@@ -7,9 +7,9 @@
 - Analytics
 - Permalink simplify initialization
 - Inputs with max length counter
+- GDPR Consents
 
 TODO:
 - Drag and Drop
-- Site uses Cookies
 - Browser Cache
 - Maps to add Bing maps

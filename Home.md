@@ -12,7 +12,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] Browser Cache: reads/writes JSON serialized data to browser cache.
    - [ ] Cache Storage
 - [ ] *SEO (Search Engine Optimization) package to simplify HTML Head updates.
-- [ ] *Analytics for tracking Blazor app usage (Google)
+- [X] Analytics for tracking Blazor app usage (Google)
 
 ## Planned UI Components:
 - [x] Debounce: delaying onChanged event on HTML inputs:
@@ -66,9 +66,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [ ] Calling Code Picker with Flags: Phone number field with country codes and flags.
    - [ ] Country selector with flags.
    - [ ] US States selector with flags.
-- [x] *GDPR Consents: "This site uses cookies" banner and popup with Accept/Reject and value should be stored in browser storage.
-   - *[ ] Simple banner at page bottom/top with Accept/Reject
-   - *[ ] Overlay with popup with toggles and detailed cookies info
+- [x] GDPR Consents: "This site uses cookies" banner and popup with Accept/Reject and value should be stored in browser storage.
+   - [X] Simple banner at page bottom/top with Accept/Reject
+   - [X] Overlay with popup with toggles and detailed cookies info
 - [ ] *Drag&Drop: support for drag and drop in Blazor.
 - [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 - [X] Toggle:

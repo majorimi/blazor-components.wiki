@@ -44,8 +44,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Element: overlay wrapper with content and loading content
 - [ ] *Notifications: UI notification controls
    - [ ] Alert: with title and content, close X button also configurable with TimerControl to auto close
-   - [ ] Tooltip: custom tooltip message on elements
-   - [ ] Toast notification: with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear
+   - [ ] HTML5 Notification: acquire User consent and use HTML5 API to show notifications
+   - [ ] Toast: with different locations (top-right, bottom, etc) custom content, customization animations, use TimerControl to disappear   
+- [ ] *Tooltip: custom tooltip message on elements
 - [x] Modal Dialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
 - [x] CSS events: JS support for animation and transition events with injectable Services and Component wrapper
   - [x] animation: supports 3 events add/remove

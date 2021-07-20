@@ -84,8 +84,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [ ] MultiImage Uploader: multi select with preview, reordering, edit, delete... Size limit support with image processing (resize, reduce if it is possible)...
 - [ ] Ad control: wrap advertisement scripts and HTML elements, etc.
 - [x] *Maps components: wrapping features to .Net Blazor components which supports: paths, pins, clusters, events, etc.
-   - [x] Gmap and Static and JavaScript API maps.
+   - [x] Google maps Static and JavaScript API maps.
    - [ ] *Bing maps
+   - [ ] *Mapbox
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
 - [ ] *Star rating: with 5 stars scalable image with click rating, supports half star, etc.
 ***

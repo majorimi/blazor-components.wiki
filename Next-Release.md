@@ -1,4 +1,5 @@
 TODO:
+- MaxLength inputs ShowRemainingChars property
 - Notifications
 - Tooltip
 - Icon inputs

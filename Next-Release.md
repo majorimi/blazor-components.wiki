@@ -1,7 +1,8 @@
-TODO:
 - MaxLength inputs ShowRemainingChars property
 - Notifications
-- Tooltip
+- LoadingElement Overlay fixes, OnOverlayClicked event to use as Static overlay
+TODO:
+- Tooltips
 - Icon inputs
 - Country Inputs
 - Star rating

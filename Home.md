@@ -29,7 +29,6 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Browser Lang JS
    - [x] GEO JS (Geolocation features, GPS access)
    - [ ] Media JS (Microphone, camera access)
-   - [ ] Notification JS (browser supported Notifications API)
    - [x] Head JS
    - [x] Browser time simple: `new Date();`
    - [x] Browser color theme dark/light mode, etc.
@@ -44,9 +43,9 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Element: overlay wrapper with content and loading content
 - [ ] *Notifications: UI notification controls
    - [x] Alert: with title and content, close X button also configurable with TimerControl to auto close
-   - [ ] HTML5 Notification: acquire User consent and use HTML5 API to show notifications
+   - [x] HTML5 Notification: acquire User consent and use HTML5 API to show notifications
    - [ ] Toast: with different locations (top-right, bottom, etc) custom content, customization, animations, use TimerControl to disappear  
-- [ ] Popups
+- [ ] *Popups
   - [ ] *Tooltip: custom tooltip message on elements
   - [ ] *Popover window with custom content
 - [x] Modal Dialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
@@ -60,6 +59,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] MaxLengthTextarea
    - [x] MaxLengthInputTextArea
    - [ ] *Generic input with icon: e.g. search box "magnifier" icon and "x" to clear text, "collapse" on hover etc.
+   - [ ] *Star rating: with 5 stars scalable image with click rating, supports half star, etc.
 - [ ] DateTime inputs:
    - [ ] DateTime picker: input field which renders a customizable calendar control
    - [ ] Time picker: input field with time selector available
@@ -91,7 +91,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [ ] *Bing maps
    - [ ] *Mapbox
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
-- [ ] *Star rating: with 5 stars scalable image with click rating, supports half star, etc.
+- [ ] Grid
 ***
 
 ### Known problems and potential improvements:

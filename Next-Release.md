@@ -1,7 +1,7 @@
 - MaxLength inputs ShowRemainingChars property
-- Notifications
 - LoadingElement Overlay fixes, OnOverlayClicked event to use as Static overlay
 - Toggle Switch and Button event handle fix
+- Notifications components and services (new)
 
 TODO:
 - Tooltips

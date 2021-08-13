@@ -1,6 +1,7 @@
 - MaxLength inputs ShowRemainingChars property
 - LoadingElement Overlay fixes, OnOverlayClicked event to use as Static overlay
 - Toggle Switch and Button event handle fix
+- TabItem fixed item not shown without TabsPanel event.
 - Notifications components and services (new)
 
 TODO:

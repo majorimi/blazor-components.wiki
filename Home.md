@@ -41,10 +41,10 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Button: disabled button with customized animation and overlay until a specified Async operation finished.
    - [x] Page: page overlay with loading content
    - [x] Element: overlay wrapper with content and loading content
-- [ ] *Notifications: UI notification controls
+- [x] Notifications: UI notification controls
    - [x] Alert: with title and content, close X button also configurable with TimerControl to auto close
    - [x] HTML5 Notification: acquire User consent and use HTML5 API to show notifications
-   - [ ] Toast: with different locations (top-right, bottom, etc) custom content, customization, animations, use TimerControl to disappear  
+   - [x] Toast: with different locations (top-right, bottom, etc) custom content, customization, animations, use TimerControl to disappear  
 - [ ] *Popups
   - [ ] *Tooltip: custom tooltip message on elements
   - [ ] *Popover window with custom content
@@ -53,7 +53,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
   - [x] animation: supports 3 events add/remove
   - [x] transition: CSS supports 1 event add/remove
 - [ ] RichTextEditor: Enables Markdown/Html enabled text editor
-- [x] Text Inputs: Icon inputs (e.g. search box) max length counter limiting maximum chars for inputs and showing remaining countdown:
+- [x] Input controls: Icon inputs (e.g. search box) max length counter limiting maximum chars for inputs and showing remaining countdown:
    - [x] MaxLengthInput
    - [x] MaxLengthInputText
    - [x] MaxLengthTextarea
@@ -63,6 +63,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] DateTime inputs:
    - [ ] DateTime picker: input field which renders a customizable calendar control
    - [ ] Time picker: input field with time selector available
+- [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 - [ ] Dropdown with checkbox list and multiple select.
 - [ ] *Country Inputs:
    - [ ] Calling Code Picker with Flags: Phone number field with country codes and flags.
@@ -72,7 +73,6 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [X] Simple banner at page bottom/top with Accept/Reject
    - [X] Overlay with popup with toggles and detailed cookies info
 - [ ] *Drag&Drop: support for drag and drop in Blazor.
-- [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 - [X] Toggle:
   - [x] Switch: Razor toggle switch for bool value (circle, rounded, square) CSS background color and could be disabled.
   - [X] Button: Razor toggle button for bool value with customizable Content, CSS background color and could be disabled. 

@@ -1,7 +1,9 @@
 - MaxLength inputs ShowRemainingChars property
 - LoadingElement Overlay fixes, OnOverlayClicked event to use as Static overlay
 - Toggle Switch and Button event handle fix
-- TabItem fixed item not shown without TabsPanel event.
+- Tabs fixed
+  - item not shown without TabsPanel event
+  - CSS cleanups, no more duplicated classes in HTML
 - GoogleMaps marker initialization fix
 - Permalink component CSS cleanups, no more duplicated classes in HTML
 - Collapse component CSS cleanups, no more duplicated classes in HTML

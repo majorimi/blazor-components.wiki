@@ -1,6 +1,6 @@
-- JsInterop: More smooth scroll, scroll bug fixes
-- PermalinkWatcher: event, smooth scroll
-- Tabs: select tab by permalink
+- JsInterop: More smooth scroll, scroll bug fixes, INavigationHistoryService
+- PermalinkWatcher: PermalinkDetected event, ChangePermalink(), smooth scroll
+- Tabs: select/activate tab by permalink name
 - Tooltips
 - Icon inputs
 - Country Inputs

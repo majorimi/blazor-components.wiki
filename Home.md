@@ -32,6 +32,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Head JS
    - [x] Browser time simple: `new Date();`
    - [x] Browser color theme dark/light mode, etc.
+   - [x] Browser History JS
 - [x] Typeahead input: typeahead input with customizable templated dropdown, multiselect, etc.
    - [x] TypeaheadInput
    - [x] TypeaheadInputText

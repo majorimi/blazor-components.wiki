@@ -92,6 +92,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [ ] *Mapbox
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
 - [ ] Grid
+- [ ] Confetti: https://www.cssscript.com/confetti-falling-animation/
 ***
 
 ## Known problems and potential improvements:

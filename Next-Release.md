@@ -1,4 +1,4 @@
-- JsInterop: More smooth scroll,
+- JsInterop: More smooth scroll, scroll bug fixes
 - PermalinkWatcher: event, smooth scroll
 - Tabs: select tab by permalink
 - Tooltips

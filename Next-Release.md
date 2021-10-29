@@ -1,6 +1,7 @@
 - JsInterop: More smooth scroll, scroll bug fixes, INavigationHistoryService
 - PermalinkWatcher: PermalinkDetected event, ChangePermalink(), smooth scroll
 - Tabs: select/activate tab by permalink name
+- Collapse: https://github.com/majorimi/blazor-components/issues/99
 - Tooltips
 - Icon inputs
 - Country Inputs

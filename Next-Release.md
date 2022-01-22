@@ -2,7 +2,11 @@
 - PermalinkWatcher: PermalinkDetected event, ChangePermalink(), smooth scroll
 - Tabs: select/activate tab by permalink name
 - Collapse: https://github.com/majorimi/blazor-components/issues/99
-- Maps: https://github.com/majorimi/blazor-components/issues/109  https://github.com/majorimi/blazor-components/issues/105
+- Maps: 
+  - https://github.com/majorimi/blazor-components/issues/109, 
+  - https://github.com/majorimi/blazor-components/issues/105,
+  - Drawing on map
+- Advanced EditForm
 - Typeahead: https://github.com/majorimi/blazor-components/issues/104
 - Tooltips
 - Icon inputs

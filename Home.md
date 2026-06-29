@@ -96,6 +96,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [ ] Grid
 - [ ] Confetti: https://www.cssscript.com/confetti-falling-animation/
 - [ ] *Advanced EditForm: autosave, prompt on navigation, etc.
+- [ ] WebGL
 ***
 
 ## Known problems and potential improvements:

@@ -28,7 +28,6 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [X] Clipboard JS
    - [x] Browser Lang JS
    - [x] GEO JS (Geolocation features, GPS access)
-   - [ ] Media JS (Microphone, camera access)
    - [x] Head JS
    - [x] Browser time simple: `new Date();`
    - [x] Browser color theme dark/light mode, etc.
@@ -46,25 +45,26 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [x] Alert: with title and content, close X button also configurable with TimerControl to auto close
    - [x] HTML5 Notification: acquire User consent and use HTML5 API to show notifications
    - [x] Toast: with different locations (top-right, bottom, etc) custom content, customization, animations, use TimerControl to disappear  
-- [ ] *Popups
-  - [ ] *Tooltip: custom tooltip message on elements
-  - [ ] *Popover window with custom content
+- [x] Popups
+  - [x] Tooltip: custom tooltip message on elements
+  - [x] Popover window with custom content
 - [x] Modal Dialog: allows to create modals (popup) with title, content and footer customizable overlay, etc.
 - [x] CSS events: JS support for animation and transition events with injectable Services and Component wrapper
   - [x] animation: supports 3 events add/remove
   - [x] transition: CSS supports 1 event add/remove
-- [ ] RichTextEditor: Enables Markdown/Html enabled text editor
 - [x] Input controls: Icon inputs (e.g. search box) max length counter limiting maximum chars for inputs and showing remaining countdown:
    - [x] MaxLengthInput
    - [x] MaxLengthInputText
    - [x] MaxLengthTextarea
    - [x] MaxLengthInputTextArea
+   - [x] RichTextEditor: Enables Markdown/Html enabled text editor
+   - [x] Markdown editor with split and priview etc.
    - [ ] *Generic input with icon: e.g. search box "magnifier" icon and "x" to clear text, "collapse" on hover etc.
    - [ ] *Star rating: with 5 stars scalable image with click rating, supports half star, etc.
 - [ ] DateTime inputs:
    - [ ] DateTime picker: input field which renders a customizable calendar control
    - [ ] Time picker: input field with time selector available
-- [ ] *Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
+- [x] Color picker: dropdown with color rendered opens a pane with named colors and HUE slider and RGB, Hex color values.
 - [ ] Dropdown with checkbox list and multiple select.
 - [ ] *Country Inputs:
    - [ ] Calling Code Picker with Flags: Phone number field with country codes and flags.
@@ -73,7 +73,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
 - [x] GDPR Consents: "This site uses cookies" banner and popup with Accept/Reject and value should be stored in browser storage.
    - [X] Simple banner at page bottom/top with Accept/Reject
    - [X] Overlay with popup with toggles and detailed cookies info
-- [ ] *Drag&Drop: support for drag and drop in Blazor.
+- [x] Drag&Drop: support for drag and drop in Blazor.
 - [X] Toggle:
   - [x] Switch: Razor toggle switch for bool value (circle, rounded, square) CSS background color and could be disabled.
   - [X] Button: Razor toggle button for bool value with customizable Content, CSS background color and could be disabled. 
@@ -92,6 +92,7 @@ Welcome to the blazor-components wiki. Below you can read about Extension and co
    - [ ] *Bing maps
    - [ ] *Mapbox
 - [ ] Breadcrumb: breadcrumb navigation service and Link component.
+- [ ] Media components and services (Microphone, camera access)
 - [ ] Grid
 - [ ] Confetti: https://www.cssscript.com/confetti-falling-animation/
 - [ ] *Advanced EditForm: autosave, prompt on navigation, etc.
